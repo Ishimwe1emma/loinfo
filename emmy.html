@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+
+<div class="modal_close">
+  <div class="login-container">
+    
+   
+  <h1 class="login-title">Welcome to AMAREBE Initiative</h1>
+
+
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab-button active" data-form="login-form">Login</button>
+      <button class="tab-button" data-form="signup-form">Sign Up</button>
+    </div>
+
+    <!-- Login Form -->
+    <form class="login-form active-form">
+      <div class="input-group">
+        <input type="email" id="email" placeholder=" " required>
+        <label for="email">Email</label>
+      </div>
+      <div class="input-group">
+        <input type="password" id="password" placeholder=" " required>
+        <label for="password">Password</label>
+      </div>
+      <button type="submit" class="login-button">Login</button>
+    </form>
+    
+    <!-- Sign Up Form -->
+    <form class="signup-form hidden-form">
+      <div class="input-group">
+        <input type="text" id="new-username" placeholder=" " required>
+        <label for="new-username">Username</label>
+      </div>
+      <div class="input-group">
+        <input type="email" id="signup-email" placeholder=" " required>
+        <label for="signup-email">Email</label>
+      </div>
+      <div class="input-group">
+        <input type="password" id="signup-password" placeholder=" " required>
+        <label for="signup-password">Password</label>
+      </div>
+      <div class="input-group">
+        <input type="password" id="confirm-password" placeholder=" " required>
+        <label for="confirm-password">Confirm Password</label>
+      </div>
+      <button type="submit" class="signup-button">Sign Up</button>
+    </form>
+
+    <!-- Social Login -->
+   <!-- Add this inside your login container -->
+<div class="social-login">
+  <p>Or continue with:</p>
+  <div class="social-icons">
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/" target="_blank" class="social-icon">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <!-- Google -->
+    <a href="https://accounts.google.com/" target="_blank" class="social-icon">
+      <i class="fab fa-google"></i>
+    </a>
+
+    <!-- Snapchat -->
+    <a href="https://www.snapchat.com/" target="_blank" class="social-icon">
+      <i class="fab fa-snapchat-ghost"></i>
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/" target="_blank" class="social-icon">
+      <i class="fab fa-github"></i>
+    </a>
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

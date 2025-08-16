@@ -1,0 +1,167 @@
+/* Basic body and container styling */
+body {
+  background-color: #e0e5ec; /* Light gray background for neumorphic effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.login-container {
+  background-color: #e0e5ec;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 8px 8px 16px #c8d0e7, -8px -8px 16px #ffffff; /* Neumorphic box shadow */
+  text-align: center;
+  width: 350px;
+}
+
+/* Tab buttons styling */
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.tab-button {
+  border: none;
+  background-color: #e0e5ec;
+  padding: 10px 30px;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #333;
+  transition: all 0.3s ease;
+  box-shadow: 4px 4px 8px #c8d0e7, -4px -4px 8px #ffffff;
+}
+
+.tab-button.active {
+  background-image: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+  color: white;
+  box-shadow: inset 4px 4px 8px #5c0fba, inset -4px -4px 8px #2b68eb; /* Inset shadow for "pressed" effect */
+}
+
+/* Floating label input fields */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: #e0e5ec;
+  box-shadow: inset 4px 4px 8px #c8d0e7, inset -4px -4px 8px #ffffff;
+  outline: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.input-group label {
+  position: absolute;
+  left: 12px;
+  top: 15px;
+  color: #888;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+/* Floating effect */
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 8px;
+  font-size: 12px;
+  color: #6a11cb;
+  background: #e0e5ec;
+  padding: 0 5px;
+  border-radius: 5px;
+}
+
+/* Buttons (Login & Sign Up) */
+.login-button,
+.signup-button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  color: white;
+  background-image: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+  cursor: pointer;
+  box-shadow: 4px 4px 8px #c8d0e7, -4px -4px 8px #ffffff;
+  transition: all 0.3s ease;
+}
+
+.login-button:hover,
+.signup-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 16px #c8d0e7, -8px -8px 16px #ffffff;
+  opacity: 0.95;
+}
+
+/* Social media login section */
+.social-login p {
+  color: #888;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e0e5ec;
+  box-shadow: 4px 4px 8px #c8d0e7, -4px -4px 8px #ffffff;
+  font-size: 20px;
+  text-decoration: none;
+  color: #666;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  box-shadow: inset 4px 4px 8px #c8d0e7, inset -4px -4px 8px #ffffff;
+}
+
+/* Form visibility (switching) */
+.hidden-form {
+  display: none;
+}
+
+.active-form {
+  display: block;
+}
+.social-icon i {
+  font-size: 20px;
+  color: #666;
+}
+
+.social-icon:hover i {
+  color: #2575fc; /* blue glow on hover */
+}
+.login-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  margin-bottom: 25px;
+  padding: 15px;
+  border-radius: 15px;
+  background-color: #e0e5ec;
+  box-shadow: 6px 6px 12px #c8d0e7, -6px -6px 12px #ffffff;
+  letter-spacing: 1px;
+}
